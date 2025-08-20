@@ -2,7 +2,7 @@
 <div class="productName">{{ product.name }}</div>
 <div class="productCategory">{{ product.category }}</div>
 <div class="productDescription">{{ product.description }}</div>
-<div class="productPrice product-detail-price">${{ product.price }}</div>
+<div class="productPrice">${{ product.price }}</div>
 <div class="product-actions">
-    <!-- <button class="product-quick-add-btn" (click)="addToCart(id, $event)">Add to Cart</button> -->
+    <button class="product-quick-add-btn" (click)="addToCart($event)">Add to Cart</button>
 </div>

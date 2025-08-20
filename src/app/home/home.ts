@@ -58,6 +58,12 @@ export class Home {
         }
     }
 
+    onPageChange(page: number) {
+        this.currentPage = page;
+        this.onSearch();
+        window.scrollTo(0, 0);
+    }
+
     @HostListener("window:resize", [])
     onWindowResize() {
         this.maximumProductPerPage = window.innerWidth <= 600 ? 20 : 60;

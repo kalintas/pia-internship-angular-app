@@ -1,10 +1,11 @@
 import { Component, Input, input } from '@angular/core';
 import { ProductDatabase, Product } from '../product_database';
 import { ActivatedRoute, Router } from '@angular/router';
+import { Suggestions } from "./suggestions/suggestions";
 
 @Component({
     selector: 'app-product-page',
-    imports: [],
+    imports: [Suggestions],
     templateUrl: './product-page.html',
     styleUrl: './product-page.css'
 })

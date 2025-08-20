@@ -7,7 +7,7 @@ import { Product } from '../../product_database';
   templateUrl: './product-box.html',
   styleUrl: './product-box.css',
   host: {
-    "(click)": "onClick($event)"
+    "(click)": "onClick()"
   }
 })
 
@@ -16,7 +16,11 @@ export class ProductBox {
 
   constructor(private router: Router) {}
 
-  onClick(e: MouseEvent) {
+  onClick() {
     this.router.navigate(['/product', this.product.id]);
+  }
+
+  addToCart(event: MouseEvent) {
+    event.stopPropagation(); // Prevent the click from navigating to the product page
   }
 }

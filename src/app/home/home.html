@@ -23,4 +23,5 @@
     <app-product-box *ngFor="let product of productList" [product]="product">
     </app-product-box>
 </div>
-<app-pagination [currentPage]="currentPage" [totalPages]="totalPages">
+
+<app-pagination [currentPage]="currentPage" [totalPages]="totalPages" (pageChange)="onPageChange($event)"></app-pagination>

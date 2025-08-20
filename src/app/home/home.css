@@ -84,13 +84,6 @@
     gap: 24px;
 }
 
-.cart-btn-absolute {
-    position: fixed;
-    top: 20px;
-    left: 20px;
-    z-index: 10;
-}
-
 :host {
     min-height: 100vh;
     width: 100%;
@@ -135,4 +128,11 @@
     color: #232f3e;
     letter-spacing: 2px;
     font-family: 'Segoe UI', Arial, sans-serif;
+}
+.results-count {
+    text-align: right;
+    font-size: 1.1em;
+    color: #333;
+    margin: 0 0 10px 0;
+    padding-right: 10px;
 }
